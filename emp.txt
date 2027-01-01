@@ -1,4 +1,4 @@
 Employee Details
 Name: Shekhar
-Department: Information Technology
-Salary: 35000
+Department: Computer Engineering
+Salary: 40000
