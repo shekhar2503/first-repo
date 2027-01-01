@@ -1,4 +1,4 @@
 Employee Details
 Name: Shekhar
-Department: IT
-Salary: 30000
+Department: Information Technology
+Salary: 35000
